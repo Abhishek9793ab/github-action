@@ -1,0 +1,19 @@
+
+# Workflow
+# Every workflow should have a name
+name: Hello
+
+# Trigger
+on:
+  push:
+
+# Jobs
+# Jobs should be inside the workflow
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+
+    # Steps
+    steps:
+      - name: Say hello
+        run: echo "Hello Abhishek"
